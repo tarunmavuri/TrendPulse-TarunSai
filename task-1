@@ -1,0 +1,15 @@
+import requests
+import json
+
+#url for the website
+url="https://hacker-news.firebaseio.com/v0/topstories.json"
+
+#response from url
+if url:
+    response=requests.get(url)
+    if response.status_code==200:
+        data=response.json()
+        print(data)
+    else:
+        print("Error , move on !")
+
