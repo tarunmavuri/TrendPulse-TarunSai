@@ -67,7 +67,7 @@ TrendPulse/
 Clone the repository
 
 ```bash
-git clone https://github.com/yourusername/TrendPulse.git
+git clone https://github.com/tarunmavuri/TrendPulse.git
 
 cd TrendPulse
 ```
